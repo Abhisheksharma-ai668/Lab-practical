@@ -1,0 +1,24 @@
+{
+  "name": "lab-backend",
+  "version": "1.0.0",
+  "description": "Lab backend server",
+  "main": "task.js",
+  "scripts": {
+    "start": "node task.js"
+  },
+  "dependencies": {
+    "express": "^4.22.1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Abhisheksharma-ai668/Lab-practical.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Abhisheksharma-ai668/Lab-practical/issues"
+  },
+  "homepage": "https://github.com/Abhisheksharma-ai668/Lab-practical#readme"
+}
